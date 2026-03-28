@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest \"c:\\\\Users\\\\legion\\\\Desktop\\\\test\\\\test_bubble_sort.py\" -v)",
+      "Bash(python -m unittest \"c:\\\\Users\\\\legion\\\\Desktop\\\\test\\\\test_bubble_sort.py\" -v)"
+    ]
+  }
+}

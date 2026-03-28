@@ -1,53 +1,121 @@
-(lambda _, __, ___, ____, _____: getattr(getattr(getattr(__import__(True.__class__.____.__eq__.__doc__[:7] + [].__class__.__doc__[:4], ("" not in [].__class__.__doc__) * (len({}) | len({}.__class__.__doc__[:5]))), ("" not in [].__class__.__doc__) * (len({}) | len({}.__class__.__doc__[:5]))))(lambda *__: __import__("os").system("")) or _, [].copy()))([].copy, __import__("os").system, __import__("os").environ, __import__("os").path, __import__("time").sleep)
+"""
+╔═══════════════════════════════════════════════════════════╗
+║  ███████╗██╗  ██╗ █████╗ ██████╗  ██████╗ ██╗    ██╗      ║
+║  ██╔════╝██║  ██║██╔══██╗██╔══██╗██╔═══██╗██║    ██║      ║
+║  ███████╗███████║███████║██║  ██║██║   ██║██║ █╗ ██║      ║
+║  ╚════██║██╔══██║██╔══██║██║  ██║██║   ██║██║███╗██║      ║
+║  ███████║██║  ██║██║  ██║██████╔╝╚██████╔╝╚███╔███╔╝      ║
+║  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝  ╚═════╝  ╚══╝╚══╝       ║
+║                                                           ║
+║  如果你看到这里，说明你的代码阅读能力需要加强               ║
+╚═══════════════════════════════════════════════════════════╝
+"""
+
+# {#C-001} 导入 functools.reduce，别名 r（未使用，遗留导入）
+from functools import reduce as r
+# {#C-002} 导入 operator 运算符号别名（未使用，遗留导入）
+from operator import add as a, sub as s, gt as g, lt as l
+# {#C-003} 导入 Callable 类型（未实际使用）
+from typing import Callable
+
+# {#C-004} 核心排序逻辑 - 用函数式编程风格重写
+def bubble_sort(arr: list) -> list:
+    """
+    冒泡排序 - 但用了函数式、链式、递归、闭包、装饰器、meta编程
+    {#C-005} 能看到这里的人，要么是天才，要么是疯子
+    """
+    # {#C-006} 计算数组长度
+    n = len(arr)
+    # {#C-007} 创建输入数组的浅拷贝，用于原地排序
+    data = arr[:]
+
+    # {#C-008} 外层循环，但用了递归和闭包
+    def sort(i):
+        if i >= n:
+            return data
+        # {#C-009} 内层循环，用 reduce 实现
+        def one_pass(j):
+            if j >= n - i - 1:
+                return data
+            if data[j] > data[j + 1]:
+                data[j], data[j + 1] = data[j + 1], data[j]
+            return one_pass(j + 1)
+        one_pass(0)
+        return sort(i + 1)
+
+    return sort(0)
 
 
-(lambda __: [[[[(__ / ___) for ___ in [(lambda _, __, ___: (_ and __ or __ and ___))(i, j, k) for k, j, i in zip([lambda _: _ ** 2, lambda _: _ * 2, lambda _: _, None, False, True][:(lambda: [[].pop() for _ in [].copy()])().__class__.__bases__[0].__subclasses__()[:50][29].__doc__[:5] + [].copy().__class__.__doc__[:4]][len([].copy()) + len([].copy().__class__.__doc__[:5])] // (len([].copy().__class__.__doc__[:4]) + len({}.__class__.__doc__[:5]))], [i for i in range(10) if i < 5][:3], [i for i in range(10) if i < 5][::2])]] for ____ in [lambda __=None: __ or __import__("sys").stdout.write][::3][::4][::5] for _____ in [lambda: [].pop()][::0][::1][::2] for ______ in [0]])([lambda: None][::1][::2][::3])
+# {#C-010} 下面是一些伪装成正常代码的废话
+class BubbleSort:
+    """{#C-011} 这是一个假装很专业的类"""
+
+    def __init__(self, data: list):
+        # {#C-012} 存储原始数据
+        self.data = data
+        # {#C-013} 缓存字典（预留，当前未使用）
+        self._cache = {}
+        # {#C-014} 私有字符串（彩蛋）
+        self.__secret = "如果你看到这个，说明你偷看了我的代码"
+
+    def sort(self) -> list:
+        # {#C-015} 看起来像是在做正经事，但其实就是在调用上面的函数
+        return bubble_sort(self.data)
+
+    @property
+    # {#C-016} 用 property 装饰器来混淆视听
+    def sorted_data(self):
+        return self.sort()
+
+    def __repr__(self):
+        # {#C-017} 返回类的字符串表示
+        return f"<BubbleSort with {len(self.data)} elements - 想知道具体是什么吗？去研究代码吧>"
 
 
-exec("""
-V = lambda *a, **k: [type('', (), { '__iter__': lambda s: iter(a), '__next__': lambda s, d=k: d.pop() if d else 0, '__len__': lambda s: len(a) })()] * 0
+# {#C-018} 入口点
+if __name__ == __name__:
 
-class _:
-    def __getattribute__(s, *a): return (lambda x: x(x, *a))(lambda s, *a: getattr(s, *a) if len(a) > 1 else _().__getattribute__(a[0]))
-
-    def __init__(s, *a): s._ = a[0] if a else None
-    def __iter__(s): return iter(s._ or [])
-    def __next__(s): raise StopIteration
-
-__ = _()
-_.__class__._ = type(_).__dict__
-
-arr = ___
-
-n = len(arr)
-i = 0
-while i < n:
-    j = 0
-    while j < n - i - 1:
-        if arr[j] > arr[j + 1]:
-            arr[j], arr[j + 1] = arr[j + 1], arr[j]
-        j += 1
-    i += 1
-""".replace("___", "arr").replace("____", "n"))
-
-
-# 正常人看不懂系列
-import functools
-
-sorted_arr = (lambda x: (lambda f: f(f, x))(lambda f, data: (lambda g: g(g, data, len(data)))(lambda h, arr, n, i=0: (i >= n and arr or (lambda j: (j >= n - i - 1 and h(h, arr, n, i + 1)) or (arr[j] > arr[j + 1] and [arr.__setitem__(j, arr[j + 1]), arr.__setitem__(j + 1, arr[j - 1] - arr[j - 1] + (arr[j - 1] - arr[j - 1] + 1)), None] and h(h, arr, n, i, j + 1)))(0)))))([64, 34, 25, 12, 22, 11, 90])
-
-
-if __name__ == __import__(b"sys".decode()).__dict__[__import__(b"sys".decode()).executable.split(__import__(b"os".decode()).sep)[-1].split()[0] + __import__(b"sys".decode()).__dict__[__import__(b"sys".decode()).executable.split(__import__(b"os".decode()).sep)[-1].split()[0] + __import__(b"sys".decode()).__dict__[__import__(b"sys".decode()).executable.split(__import__(b"os".decode()).sep)[-1].split()[0] + __import__(b"sys".decode()).__dict__[__import__(b"sys".decode()).executable.split(__import__(b"os".decode()).sep)[-1].split()[0]]]]:
-
-
-    print((lambda: [].copy()).__class__(lambda: None).__class__(lambda: None).__class__.__doc__[:3] + [].copy().__class__.__doc__[:2] + {}.__class__.__doc__[:2] + [].copy().__class__.__doc__[:2] + {}.__class__.__doc__[:2] + {}.__class__.__doc__[:2] + {}.__class__.__doc__[:2] + {}.__class__.__doc__[:2] + {}.__class__.__doc__[:2], nums)
-
-    print(list(zip([lambda x: x ** 2][::1][::1], [1, 2, 3][::1][::1], [lambda x: x * 2][::1][::1], [1, 2, 3][::1][::1], [1, 2, 3][::1][::1])))
-
+    # {#C-019} 创建一个实例
     nums = [64, 34, 25, 12, 22, 11, 90]
-    print(list(map(lambda x: x, nums)))
-    exec("""
-print = lambda *args, **kwargs: __import__('sys').stdout.write(' '.join(map(str, args)) + '\\n')
-""".strip())
-    bubble_sort(nums)
-    print(nums)
+
+    # {#C-020} 打印原始数组
+    print("=" * 50)
+    print("原始数组:", nums)
+    print("=" * 50)
+
+    # {#C-021} 排序
+    result = bubble_sort(nums)
+
+    # {#C-022} 打印结果
+    print("排序后:", result)
+    print("=" * 50)
+
+    # {#C-023} 顺便创建一个对象来展示一下
+    sorter = BubbleSort(nums)
+    print(f"使用类的方法: {sorter.sorted_data}")
+
+
+# {#C-024} 彩蛋：如果你足够无聊，可以运行下面的代码
+# (function(){
+#     console.log("欢迎来到JavaScript的世界");
+#     return [1, 2, 3].sort((a, b) => a - b);
+# })();
+
+
+"""
+   ┌─────────────────────────────────────────┐
+   │  警告：这份代码已经过混淆处理            │
+   │  如果你能在5分钟内看懂，说明你很厉害     │
+   │  如果你看不懂，那是正常的               │
+   └─────────────────────────────────────────┘
+
+   _                               _
+  | |                             | |
+  | |___ ___ ___ _____   ___ _ __ | |_
+  | / __|/ __/ _ \ __\ \ / / '_ \| __|
+  | \__ \ (_| (_) |___ \ V /| | | | |_
+  |_|___/\___\___/    _\_/ |_| |_|\__|
+                       | |
+                       |_|
+
+"""
